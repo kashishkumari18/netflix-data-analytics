@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Netflix Data Analytics Dashboard | Kashish Yadav</title>
+  <meta name="description" content="Interactive analytics dashboard analyzing Netflix content trends, genre distribution, country-wise production, and business insights from 8,807 titles." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- ═══════════════════════  HEADER  ═══════════════════════ -->
+<header class="site-header">
+  <div class="header-inner">
+    <div class="logo">
+      <span class="logo-n">N</span><span class="logo-rest">etflix</span>
+      <span class="logo-tag">Analytics</span>
+    </div>
+    <nav class="header-nav">
+      <a href="#overview">Overview</a>
+      <a href="#genres">Genres</a>
+      <a href="#countries">Countries</a>
+      <a href="#trends">Trends</a>
+      <a href="#insights">Insights</a>
+      <a href="#recommendations">Strategy</a>
+    </nav>
+  </div>
+</header>
+
+<!-- ═══════════════════════  HERO  ═══════════════════════ -->
+<section class="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-content">
+    <div class="hero-badge">Data Analytics Project</div>
+    <h1 class="hero-title">Netflix Content<br /><span class="gradient-text">Intelligence Dashboard</span></h1>
+    <p class="hero-sub">Uncovering content trends, audience preferences &amp; strategic business insights from <strong>8,807 Netflix titles</strong></p>
+    <div class="hero-stats" id="hero-stats">
+      <div class="hero-stat"><span class="hs-num" id="stat-total">—</span><span class="hs-label">Total Titles</span></div>
+      <div class="hero-stat"><span class="hs-num" id="stat-movies">—</span><span class="hs-label">Movies</span></div>
+      <div class="hero-stat"><span class="hs-num" id="stat-shows">—</span><span class="hs-label">TV Shows</span></div>
+      <div class="hero-stat"><span class="hs-num" id="stat-countries">—</span><span class="hs-label">Countries</span></div>
+      <div class="hero-stat"><span class="hs-num" id="stat-genres">—</span><span class="hs-label">Genres</span></div>
+    </div>
+  </div>
+  <div class="scroll-hint">↓ Scroll to explore</div>
+</section>
+
+<!-- ═══════════════════════  SECTION: OVERVIEW  ═══════════════════════ -->
+<section class="section" id="overview">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-eyebrow">Step 1 — Problem Statement</span>
+      <h2>Project Overview</h2>
+      <p class="section-sub">Analyze Netflix dataset to uncover content trends, audience preferences, and business insights that can help an OTT platform improve its content strategy.</p>
+    </div>
+
+    <div class="two-col">
+      <!-- Pie chart -->
+      <div class="card" id="overview-card">
+        <div class="card-header">
+          <span class="card-icon">🎬</span>
+          <h3>Movies vs TV Shows</h3>
+        </div>
+        <div class="chart-wrap chart-wrap--small">
+          <canvas id="pieChart"></canvas>
+        </div>
+      </div>
+
+      <!-- Problem statement card -->
+      <div class="card problem-card">
+        <div class="card-header">
+          <span class="card-icon">🎯</span>
+          <h3>Problem Statement</h3>
+        </div>
+        <ul class="ps-list">
+          <li><span class="ps-bullet">📊</span> Identify which content types and genres are most prevalent</li>
+          <li><span class="ps-bullet">🌍</span> Determine key content-producing countries</li>
+          <li><span class="ps-bullet">📈</span> Analyze growth trends over time</li>
+          <li><span class="ps-bullet">🔍</span> Uncover fastest-growing content categories</li>
+          <li><span class="ps-bullet">💡</span> Provide actionable business recommendations</li>
+        </ul>
+        <div class="tools-used">
+          <span class="tool-badge">Python</span>
+          <span class="tool-badge">Pandas</span>
+          <span class="tool-badge">Matplotlib</span>
+          <span class="tool-badge">Seaborn</span>
+          <span class="tool-badge">Chart.js</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════  SECTION: GENRES  ═══════════════════════ -->
+<section class="section section--alt" id="genres">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-eyebrow">Step 3 — EDA</span>
+      <h2>Genre Distribution</h2>
+      <p class="section-sub">Breakdown of the most popular content categories across Netflix's entire library</p>
+    </div>
+    <div class="card full-card">
+      <div class="card-header">
+        <span class="card-icon">🎭</span>
+        <h3>Top 12 Genres on Netflix</h3>
+        <span class="card-badge">By title count</span>
+      </div>
+      <div class="chart-wrap chart-wrap--tall">
+        <canvas id="genreChart"></canvas>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════  SECTION: COUNTRIES  ═══════════════════════ -->
+<section class="section" id="countries">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-eyebrow">Step 3 — EDA</span>
+      <h2>Top Content-Producing Countries</h2>
+      <p class="section-sub">Geographic distribution of Netflix's content production</p>
+    </div>
+    <div class="card full-card">
+      <div class="card-header">
+        <span class="card-icon">🌍</span>
+        <h3>Country-Wise Production Volume</h3>
+        <span class="card-badge">Top 10 countries</span>
+      </div>
+      <div class="chart-wrap chart-wrap--tall">
+        <canvas id="countryChart"></canvas>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════  SECTION: TRENDS  ═══════════════════════ -->
+<section class="section section--alt" id="trends">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-eyebrow">Step 4 — Deep Insights</span>
+      <h2>Content Growth Trends</h2>
+      <p class="section-sub">How Netflix's library has evolved year over year</p>
+    </div>
+
+    <div class="two-col">
+      <div class="card">
+        <div class="card-header">
+          <span class="card-icon">📈</span>
+          <h3>Year-wise Content Addition</h3>
+        </div>
+        <div class="chart-wrap">
+          <canvas id="yearlyChart"></canvas>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-header">
+          <span class="card-icon">🎬</span>
+          <h3>Movies vs TV Shows Over Time</h3>
+        </div>
+        <div class="chart-wrap">
+          <canvas id="typeTrendChart"></canvas>
+        </div>
+      </div>
+    </div>
+
+    <div class="two-col" style="margin-top:24px">
+      <div class="card">
+        <div class="card-header">
+          <span class="card-icon">🚀</span>
+          <h3>Fastest-Growing Genres</h3>
+          <span class="card-badge">2018 → 2020</span>
+        </div>
+        <div class="chart-wrap">
+          <canvas id="genreGrowthChart"></canvas>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-header">
+          <span class="card-icon">⭐</span>
+          <h3>Content Rating Distribution</h3>
+        </div>
+        <div class="chart-wrap">
+          <canvas id="ratingChart"></canvas>
+        </div>
+      </div>
+    </div>
+
+    <div class="card full-card" style="margin-top:24px">
+      <div class="card-header">
+        <span class="card-icon">📅</span>
+        <h3>Monthly Content Addition Pattern</h3>
+        <span class="card-badge">Which month sees the most uploads?</span>
+      </div>
+      <div class="chart-wrap">
+        <canvas id="monthlyChart"></canvas>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════  SECTION: KEY INSIGHTS  ═══════════════════════ -->
+<section class="section" id="insights">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-eyebrow">Step 4 — Deep Insights</span>
+      <h2>Key Findings</h2>
+      <p class="section-sub">Data-driven insights extracted from the Netflix library analysis</p>
+    </div>
+
+    <div class="insights-grid">
+      <div class="insight-card insight-card--red">
+        <div class="insight-icon">📊</div>
+        <h4>Content Split</h4>
+        <p>Netflix library is approximately <strong>60% Movies</strong> and <strong>40% TV Shows</strong>, though TV Shows drive higher user engagement per title.</p>
+      </div>
+      <div class="insight-card insight-card--dark">
+        <div class="insight-icon">🌏</div>
+        <h4>US Dominance</h4>
+        <p>United States leads content production with <strong>~29% share</strong>. India is the fastest-growing market, second in volume.</p>
+      </div>
+      <div class="insight-card insight-card--red">
+        <div class="insight-icon">🎭</div>
+        <h4>Genre Leader</h4>
+        <p>International Movies, Dramas, and Documentaries are the top 3 content categories by volume.</p>
+      </div>
+      <div class="insight-card insight-card--dark">
+        <div class="insight-icon">🚀</div>
+        <h4>Fastest Growth</h4>
+        <p>International Movies grew by <strong>79%</strong> from 2018–2020. Reality TV and Anime Series follow closely.</p>
+      </div>
+      <div class="insight-card insight-card--red">
+        <div class="insight-icon">📅</div>
+        <h4>Peak Release Month</h4>
+        <p>Q4 (Oct–Dec) sees the highest content additions, aligned with holiday viewing spikes.</p>
+      </div>
+      <div class="insight-card insight-card--dark">
+        <div class="insight-icon">🔞</div>
+        <h4>Audience Maturity</h4>
+        <p><strong>TV-MA</strong> is the most common rating, signaling Netflix's primary audience is adults 18+.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════  SECTION: RECOMMENDATIONS  ═══════════════════════ -->
+<section class="section section--alt" id="recommendations">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-eyebrow">Step 5 — Business Strategy</span>
+      <h2>Business Recommendations</h2>
+      <p class="section-sub">Actionable strategies for an OTT platform based on data insights</p>
+    </div>
+
+    <div class="recs-container" id="recs-container">
+      <!-- Populated by JS -->
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════  FOOTER  ═══════════════════════ -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <span class="logo-n">N</span><span class="logo-rest">etflix</span>
+        <span class="logo-tag">Analytics</span>
+      </div>
+      <p class="footer-copy">Built with Python · Pandas · Matplotlib · Chart.js<br />
+        Data Analytics Project by <strong>Kashish Yadav</strong></p>
+      <div class="footer-links">
+        <a href="https://github.com/kashishyadav" target="_blank">GitHub</a>
+        <a href="https://linkedin.com/in/kashishyadav" target="_blank">LinkedIn</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="dashboard.js"></script>
+</body>
+</html>

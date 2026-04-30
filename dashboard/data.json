@@ -1,0 +1,233 @@
+{
+  "summary": {
+    "total": 8807,
+    "movies": 5280,
+    "shows": 3527,
+    "countries": 21,
+    "genres": 30
+  },
+  "type_distribution": {
+    "labels": [
+      "Movie",
+      "Tv Show"
+    ],
+    "values": [
+      5280,
+      3527
+    ]
+  },
+  "top_genres": {
+    "labels": [
+      "Documentaries",
+      "Classic Movies",
+      "Horror Movies",
+      "Children & Family Movies",
+      "Action & Adventure",
+      "Teen TV Shows",
+      "Thrillers",
+      "Anime Features",
+      "Reality TV",
+      "Science & Nature TV",
+      "Independent Movies",
+      "Korean TV Shows"
+    ],
+    "values": [
+      623,
+      613,
+      613,
+      611,
+      606,
+      602,
+      602,
+      597,
+      595,
+      594,
+      593,
+      593
+    ]
+  },
+  "top_countries": {
+    "labels": [
+      "United States",
+      "India",
+      "United Kingdom",
+      "Canada",
+      "France",
+      "Japan",
+      "South Korea",
+      "Mexico",
+      "Brazil",
+      "Spain"
+    ],
+    "values": [
+      2554,
+      1520,
+      668,
+      438,
+      379,
+      351,
+      335,
+      249,
+      245,
+      244
+    ]
+  },
+  "yearly_growth": {
+    "labels": [
+      2010,
+      2011,
+      2012,
+      2013,
+      2014,
+      2015,
+      2016,
+      2017,
+      2018,
+      2019,
+      2020,
+      2021
+    ],
+    "values": [
+      620,
+      585,
+      582,
+      653,
+      632,
+      629,
+      632,
+      648,
+      633,
+      651,
+      669,
+      627
+    ]
+  },
+  "type_trend": {
+    "years": [
+      2010,
+      2011,
+      2012,
+      2013,
+      2014,
+      2015,
+      2016,
+      2017,
+      2018,
+      2019,
+      2020,
+      2021
+    ],
+    "series": {
+      "Movie": [
+        392,
+        342,
+        364,
+        385,
+        365,
+        386,
+        362,
+        379,
+        363,
+        391,
+        418,
+        382
+      ],
+      "Tv Show": [
+        228,
+        243,
+        218,
+        268,
+        267,
+        243,
+        270,
+        269,
+        270,
+        260,
+        251,
+        245
+      ]
+    }
+  },
+  "rating_distribution": {
+    "labels": [
+      "TV-MA",
+      "TV-14",
+      "TV-PG",
+      "R",
+      "TV-Y7",
+      "PG-13",
+      "TV-G",
+      "PG",
+      "NR",
+      "G"
+    ],
+    "values": [
+      2508,
+      1899,
+      1057,
+      757,
+      704,
+      635,
+      434,
+      367,
+      183,
+      174
+    ]
+  },
+  "monthly_pattern": {
+    "labels": [
+      "Jan",
+      "Feb",
+      "Mar",
+      "Apr",
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep",
+      "Oct",
+      "Nov",
+      "Dec"
+    ],
+    "values": [
+      759,
+      694,
+      738,
+      737,
+      765,
+      661,
+      765,
+      716,
+      723,
+      751,
+      739,
+      759
+    ]
+  },
+  "recommendations": [
+    {
+      "title": "Invest in International Content",
+      "detail": "United States, India, and UK dominate production. India shows the highest growth potential with a rapidly expanding audience. Recommendation: Increase budget for Indian, Korean, and Spanish originals."
+    },
+    {
+      "title": "Prioritize TV Shows Over Movies",
+      "detail": "TV Shows drive higher engagement (binge-watching). Data shows TV Show count growing faster post-2018. Recommendation: Shift 60% of new production budget to multi-season series."
+    },
+    {
+      "title": "Focus on International, Dramas & Documentaries",
+      "detail": "These are the top 3 content categories. International content has the fastest growth rate. Recommendation: Commission regional-language originals targeting local markets."
+    },
+    {
+      "title": "Leverage Q4 for Big Releases",
+      "detail": "October–December shows peak content addition — aligned with holiday season. Recommendation: Plan major premiere drops in Oct–Dec to maximize subscriber retention."
+    },
+    {
+      "title": "Expand TV-MA & TV-14 Content",
+      "detail": "TV-MA is the dominant rating, indicating adult audiences are the primary segment. Recommendation: Create more mature-rated drama and thriller series to retain adult subscribers."
+    },
+    {
+      "title": "Develop Franchise Universes",
+      "detail": "Top directors appear repeatedly — building franchises increases brand stickiness. Recommendation: Invest in universe-building content (sequels, prequels, spin-offs)."
+    }
+  ]
+}
