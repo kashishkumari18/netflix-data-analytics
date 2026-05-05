@@ -180,8 +180,8 @@ The project includes a fully interactive **web dashboard** built with Chart.js:
 
 **Kashish Kumari**
 
-[![GitHub](https://img.shields.io/badge/GitHub-kashishyadav-181717?style=flat&logo=github)](https://github.com/kashishyadav)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin)](https://linkedin.com/in/kashishyadav)
+[![GitHub](https://img.shields.io/badge/GitHub-kashishkumari18-181717?style=flat&logo=github)](https://github.com/kashishkumari18)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin)](https://linkedin.com/in/kashish-kumari-a8b664386/)
 
 ---
 
