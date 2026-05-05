@@ -178,7 +178,7 @@ The project includes a fully interactive **web dashboard** built with Chart.js:
 
 ## 👨‍💻 Author
 
-**Kashish Yadav**
+**Kashish Kumari**
 
 [![GitHub](https://img.shields.io/badge/GitHub-kashishyadav-181717?style=flat&logo=github)](https://github.com/kashishyadav)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin)](https://linkedin.com/in/kashishyadav)
